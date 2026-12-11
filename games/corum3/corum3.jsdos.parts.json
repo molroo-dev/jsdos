@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "fileName": "corum3.jsdos",
+  "mimeType": "application/octet-stream",
+  "totalSize": 392813160,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "corum3.jsdos.part001",
+      "size": 47185920,
+      "sha256": "28f23e905ffae25be7624dc49acab406b9325149047c84cf45a1f7fc560df66f"
+    },
+    {
+      "path": "corum3.jsdos.part002",
+      "size": 47185920,
+      "sha256": "bcf0ab096ad045a920668bda1f53ce64fd978ace7a11738a71625b3dc6ed1ed8"
+    },
+    {
+      "path": "corum3.jsdos.part003",
+      "size": 47185920,
+      "sha256": "638ec6562ef5f9a1354dda0f42e11bb585d1f5ccb33d76ab89008d7b5014aaf2"
+    },
+    {
+      "path": "corum3.jsdos.part004",
+      "size": 47185920,
+      "sha256": "330153c2d95babc13afb4dfd3a6691c9db8182ace3a0fbcd1a1b03b7c2c7982c"
+    },
+    {
+      "path": "corum3.jsdos.part005",
+      "size": 47185920,
+      "sha256": "f87dc3825c28c517856926a5e823648d53a3c50f8599176c1a0aa947706e5f90"
+    },
+    {
+      "path": "corum3.jsdos.part006",
+      "size": 47185920,
+      "sha256": "f64eb9f1cf6f4bf44546d9266b0e60ffb8c37865b1a04eb91f02e57350189a79"
+    },
+    {
+      "path": "corum3.jsdos.part007",
+      "size": 47185920,
+      "sha256": "f85457d2c7c8e825384d8b7a718728ca07bf59d1ebb978c90468a7e6de121f9b"
+    },
+    {
+      "path": "corum3.jsdos.part008",
+      "size": 47185920,
+      "sha256": "dc547abde1fd9f204afe67e47e7501ce59dae80cb921441a57a8038700be3428"
+    },
+    {
+      "path": "corum3.jsdos.part009",
+      "size": 15325800,
+      "sha256": "976dadec14bd06ff2ce3780a66fa40ede6605b56cf9fc77eb83492e4be017a8a"
+    }
+  ]
+}

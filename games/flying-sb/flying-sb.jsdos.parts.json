@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "fileName": "flying-sb.jsdos",
+  "mimeType": "application/octet-stream",
+  "totalSize": 317224843,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "flying-sb.jsdos.part001",
+      "size": 47185920,
+      "sha256": "7fe47ebb20eef7ccc488cacc2c801bb7096d59c244bee781290ecc1ff7c1ee9b"
+    },
+    {
+      "path": "flying-sb.jsdos.part002",
+      "size": 47185920,
+      "sha256": "4f3f5fc59a81ffd5de64abe994cfd55912efaade8b8e686da3bcc8c7ca118bbc"
+    },
+    {
+      "path": "flying-sb.jsdos.part003",
+      "size": 47185920,
+      "sha256": "b88b4d9d718da3769894e40501bf6e9a0b46aa1216c9a4d8f806c721fcd86c3c"
+    },
+    {
+      "path": "flying-sb.jsdos.part004",
+      "size": 47185920,
+      "sha256": "93d49fdd4588160058da07593b557d7197b1b3fd78f5bdc55ec8019d7ce138e3"
+    },
+    {
+      "path": "flying-sb.jsdos.part005",
+      "size": 47185920,
+      "sha256": "1a601c051d75e185955f0722eeacc67274abb59448a81e6746e3dca6b57ddb7c"
+    },
+    {
+      "path": "flying-sb.jsdos.part006",
+      "size": 47185920,
+      "sha256": "3f9aaed08dfe97c7014b89b5f108f44c1698c41d7fb5f3b762267e04edefb400"
+    },
+    {
+      "path": "flying-sb.jsdos.part007",
+      "size": 34109323,
+      "sha256": "99535e24c0ed1e270dcb59af093f7c2a34de2715acbc3d6793c2548b89e62bd6"
+    }
+  ]
+}

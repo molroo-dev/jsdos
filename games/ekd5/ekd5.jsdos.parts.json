@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "fileName": "ekd5.jsdos",
+  "mimeType": "application/octet-stream",
+  "totalSize": 149341976,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "ekd5.jsdos.part001",
+      "size": 47185920,
+      "sha256": "b25e41b0eed5db508dce04ef2b296c1cc91bc69538d4e41af78e45501d466cab"
+    },
+    {
+      "path": "ekd5.jsdos.part002",
+      "size": 47185920,
+      "sha256": "f014bc9a7bf5a484f736202ce6d0aa13b890c4cbca9fa6c1c1dee325524d8999"
+    },
+    {
+      "path": "ekd5.jsdos.part003",
+      "size": 47185920,
+      "sha256": "68aeb42cebec6b9c2a5e70933056ec9d73bfba1bdf2cdcb9e0ae9b97a86b7350"
+    },
+    {
+      "path": "ekd5.jsdos.part004",
+      "size": 7784216,
+      "sha256": "fe8ccc1134cf7c15905b346bf639e58d22d8575a99c8437b2d18dc6c0dfc72dd"
+    }
+  ]
+}

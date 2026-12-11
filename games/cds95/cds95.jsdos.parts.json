@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "fileName": "cds95.jsdos",
+  "mimeType": "application/octet-stream",
+  "totalSize": 314138690,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "cds95.jsdos.part001",
+      "size": 47185920,
+      "sha256": "b8b561660f19733e587d31ae3c584e407c6673f3df10de17e63ca6ccf003f641"
+    },
+    {
+      "path": "cds95.jsdos.part002",
+      "size": 47185920,
+      "sha256": "52d75928157ebb52b902922293a02e674d3c6dba221480561c66220bbfa6c05f"
+    },
+    {
+      "path": "cds95.jsdos.part003",
+      "size": 47185920,
+      "sha256": "036445b38121bf065deffa61c11ee53e3fab692fbbbd2434c734817158b1f7ae"
+    },
+    {
+      "path": "cds95.jsdos.part004",
+      "size": 47185920,
+      "sha256": "964fe23b42524ca4940ed5f0c0cea26dccab2b5710091a92f106029db415e60a"
+    },
+    {
+      "path": "cds95.jsdos.part005",
+      "size": 47185920,
+      "sha256": "c22bb9fccf65910be077220dfea4750a7e466733ac333bb02bb4b16d539d7954"
+    },
+    {
+      "path": "cds95.jsdos.part006",
+      "size": 47185920,
+      "sha256": "531a51c4d75fc0cb129cad88b6c2f0114cb409e5a6cb295ae606db8126660138"
+    },
+    {
+      "path": "cds95.jsdos.part007",
+      "size": 31023170,
+      "sha256": "35eaddd7797ee45cb556fe12bc120db213a41582b8619804f90369d4fa74f986"
+    }
+  ]
+}
