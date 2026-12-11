@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "fileName": "ssoul.jsdos",
+  "mimeType": "application/octet-stream",
+  "totalSize": 352065469,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "ssoul.jsdos.part001",
+      "size": 47185920,
+      "sha256": "a1a13921e2b5b7e615f097a9360f9406c0237d93de27e0f96e98f44ceb559814"
+    },
+    {
+      "path": "ssoul.jsdos.part002",
+      "size": 47185920,
+      "sha256": "ec6e36a8a0858272ced190615bbe35121b8f902be81740e3536ec856f8c39208"
+    },
+    {
+      "path": "ssoul.jsdos.part003",
+      "size": 47185920,
+      "sha256": "caeff2c947bd8500f17fe3b6b1467ec2cc346afdbf76f284941ed63b3b4a0dda"
+    },
+    {
+      "path": "ssoul.jsdos.part004",
+      "size": 47185920,
+      "sha256": "aa3c3e779fbe5e5bc58fd495e77ea8fd103251273f726a542c1c7b077c6036f2"
+    },
+    {
+      "path": "ssoul.jsdos.part005",
+      "size": 47185920,
+      "sha256": "b4221bda44d9b4b7ef1813ac1335685df12b6fc59328e2f67ac6b89b06f7e9ef"
+    },
+    {
+      "path": "ssoul.jsdos.part006",
+      "size": 47185920,
+      "sha256": "4a1da741ebb884404d797faff3e280afd6f5f8fc05f6b5e1fdec79cc6d63c9e4"
+    },
+    {
+      "path": "ssoul.jsdos.part007",
+      "size": 47185920,
+      "sha256": "3e4cb29e46fd802e50ec55dd88b652837bee0e9ac2e850c5bfa44d5ba005159f"
+    },
+    {
+      "path": "ssoul.jsdos.part008",
+      "size": 21764029,
+      "sha256": "0e1e1bade27c7b4fafac150334dc861184c133855d7f6651fbaa739980306d08"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "fileName": "ys2eternal.jsdos",
+  "mimeType": "application/octet-stream",
+  "totalSize": 376024157,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "ys2eternal.jsdos.part001",
+      "size": 47185920,
+      "sha256": "f2ad1c1841d479ba9dd07504dcfbdc9721f9b480c301594f5c3ccf245745394e"
+    },
+    {
+      "path": "ys2eternal.jsdos.part002",
+      "size": 47185920,
+      "sha256": "860370647959ab810042fa4c92205cee31e2af19252276a391ea05225ca36b6b"
+    },
+    {
+      "path": "ys2eternal.jsdos.part003",
+      "size": 47185920,
+      "sha256": "948237d880ed71e5f97f8dfe93c15e855654be230f974c889f102a9c1e200b41"
+    },
+    {
+      "path": "ys2eternal.jsdos.part004",
+      "size": 47185920,
+      "sha256": "db4dc9ac76f33e462b9f98bc9e81e2dc2fdc2ffab581b3813a54623b7f01ede0"
+    },
+    {
+      "path": "ys2eternal.jsdos.part005",
+      "size": 47185920,
+      "sha256": "3acb5c89dae565534986febf50b5403a927eb392d1a69607c7c4592a36b92024"
+    },
+    {
+      "path": "ys2eternal.jsdos.part006",
+      "size": 47185920,
+      "sha256": "6ec2292c9c8b5d8b6e52a98bd0ad6b37b6e6c08b0e27b0d54d9616e9d4a40e6b"
+    },
+    {
+      "path": "ys2eternal.jsdos.part007",
+      "size": 47185920,
+      "sha256": "1ca7ead14b89b94ea916a06329a12303ff3c672eedd1211c04c1a6040419e5bc"
+    },
+    {
+      "path": "ys2eternal.jsdos.part008",
+      "size": 45722717,
+      "sha256": "cb5d959335a685d6b6287e3d100fada2e785d1f64764799643c9e6fbbc80cc4d"
+    }
+  ]
+}

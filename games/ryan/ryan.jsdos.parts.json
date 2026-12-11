@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "fileName": "ryan.jsdos",
+  "mimeType": "application/octet-stream",
+  "totalSize": 109869796,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "ryan.jsdos.part001",
+      "size": 47185920,
+      "sha256": "9d0fed1e13bd2dd56bc3508bb57b6f5288ae5e11445fbe9dc24303ec9e65318a"
+    },
+    {
+      "path": "ryan.jsdos.part002",
+      "size": 47185920,
+      "sha256": "1013d52ecfc410e1227a864635df73a12bffdb0983d5aa50e9ac0fdddf8cc1c2"
+    },
+    {
+      "path": "ryan.jsdos.part003",
+      "size": 15497956,
+      "sha256": "52950579d27556f33a4d86e7fe8f02bb91619b954d41f5bb9c5e2dd160f436f9"
+    }
+  ]
+}
