@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "fileName": "wizard1.jsdos",
+  "mimeType": "application/octet-stream",
+  "totalSize": 125161039,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "wizard1.jsdos.part001",
+      "size": 47185920,
+      "sha256": "db62a950345f37dc43424392d2b1af5b9d6ec0bcd91072284250a45a6e5531b7"
+    },
+    {
+      "path": "wizard1.jsdos.part002",
+      "size": 47185920,
+      "sha256": "b2e46ccb45b262cf3c7d3715a7fd0ba39afacd22d7fafb2ac7ae7f4c3ff1be50"
+    },
+    {
+      "path": "wizard1.jsdos.part003",
+      "size": 30789199,
+      "sha256": "ffa4b775d671465922f33b0f32e95a626d08ce465a1ca2b48701606debb0b6a0"
+    }
+  ]
+}
