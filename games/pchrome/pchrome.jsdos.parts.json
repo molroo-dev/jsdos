@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "fileName": "pchrome.jsdos",
+  "mimeType": "application/octet-stream",
+  "totalSize": 125362668,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "pchrome.jsdos.part001",
+      "size": 47185920,
+      "sha256": "930c0e70cc3d40425f2b23bdc55d53c1cdd5908ebf6ea6501a55cbe22f76db41"
+    },
+    {
+      "path": "pchrome.jsdos.part002",
+      "size": 47185920,
+      "sha256": "42ba77f46f95016e8b40254f3752a1566957f738444db3570a412c3fb48d3bd2"
+    },
+    {
+      "path": "pchrome.jsdos.part003",
+      "size": 30990828,
+      "sha256": "9106061152a2a9280018197a465db4b4d0ac9f4f09bf1dbf1b6e08d898a4533b"
+    }
+  ]
+}

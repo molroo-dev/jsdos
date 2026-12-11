@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "fileName": "ft1.jsdos",
+  "mimeType": "application/octet-stream",
+  "totalSize": 234328321,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "ft1.jsdos.part001",
+      "size": 47185920,
+      "sha256": "8bb9f2f9fefe631f0eaaa1b11fd8e428a2305df81f45db5657f37ea3b876f9f4"
+    },
+    {
+      "path": "ft1.jsdos.part002",
+      "size": 47185920,
+      "sha256": "cd19ba347f003b2d6dba6da39b5b1705950ce333c5ce6f82b869b768e98e2418"
+    },
+    {
+      "path": "ft1.jsdos.part003",
+      "size": 47185920,
+      "sha256": "170bac9283b1ea15e1450fe150d9948035ba8d6e21a8bb44043583f37d64269f"
+    },
+    {
+      "path": "ft1.jsdos.part004",
+      "size": 47185920,
+      "sha256": "b58f2788d58fcc55693ffda269942a5d63828b4e31134deaca4edfce50325172"
+    },
+    {
+      "path": "ft1.jsdos.part005",
+      "size": 45584641,
+      "sha256": "42e1ad3d26153965e8fea28e883f3a6e2b3de523dd010bf91dae42e783bb973c"
+    }
+  ]
+}

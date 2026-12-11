@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "fileName": "merturl1.jsdos",
+  "mimeType": "application/octet-stream",
+  "totalSize": 180777110,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "merturl1.jsdos.part001",
+      "size": 47185920,
+      "sha256": "b0a280501c458eb9f70a7c8eba451cf811d97efac897c9db375b506383e87ddd"
+    },
+    {
+      "path": "merturl1.jsdos.part002",
+      "size": 47185920,
+      "sha256": "203602345339985bd672429e9308aee09e98dccb42e94255b0a528938eee68be"
+    },
+    {
+      "path": "merturl1.jsdos.part003",
+      "size": 47185920,
+      "sha256": "1f737a690a3a5d8cc70060683d2d1c19e8986b570c4e7d873b6ea9d5c8a1399c"
+    },
+    {
+      "path": "merturl1.jsdos.part004",
+      "size": 39219350,
+      "sha256": "7764ac63cc5168092c2009248803281e71b2f8d8128b1ac052d49c3970eff837"
+    }
+  ]
+}

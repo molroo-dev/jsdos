@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "fileName": "logh.jsdos",
+  "mimeType": "application/octet-stream",
+  "totalSize": 338417126,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "logh.jsdos.part001",
+      "size": 47185920,
+      "sha256": "9f3982ba58d29bffce31337a0ad170311f04242a872fb9d83eb53a2ee53dbff0"
+    },
+    {
+      "path": "logh.jsdos.part002",
+      "size": 47185920,
+      "sha256": "2b30396013e5a7f99d4f1fe6273b5917c70782ca78e687319c0014509250f019"
+    },
+    {
+      "path": "logh.jsdos.part003",
+      "size": 47185920,
+      "sha256": "49299e252b740b363a8ace2cfb6b2b5cf277c731cf05dfee380ef2fd850db903"
+    },
+    {
+      "path": "logh.jsdos.part004",
+      "size": 47185920,
+      "sha256": "b5d0b71bee00311ce2292b642579edcde896c994e64c0a2370777fe27672dede"
+    },
+    {
+      "path": "logh.jsdos.part005",
+      "size": 47185920,
+      "sha256": "c86c29ec219bd184cdda686df3ea0a01a151aa19b2916bfd95579092de4f7fb8"
+    },
+    {
+      "path": "logh.jsdos.part006",
+      "size": 47185920,
+      "sha256": "71b98005ec68bb019e83bf027cb692671bfdb72ee99d5bad0c4ca8d7f2fb91b3"
+    },
+    {
+      "path": "logh.jsdos.part007",
+      "size": 47185920,
+      "sha256": "7dc8364d82d5c620149ee55cbb71999d22e6f9f30ab99a34fe644fc822f5c54e"
+    },
+    {
+      "path": "logh.jsdos.part008",
+      "size": 8115686,
+      "sha256": "2caae2b660ff7ccd10c87d38ed5f4f9347f0250c4636380806256e3e6351d1cb"
+    }
+  ]
+}

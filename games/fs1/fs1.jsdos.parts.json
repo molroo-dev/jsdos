@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "fileName": "fs1.jsdos",
+  "mimeType": "application/octet-stream",
+  "totalSize": 325200131,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "fs1.jsdos.part001",
+      "size": 47185920,
+      "sha256": "000b857ae919f8906999463921f9a8dbf66a404b252b3cb323cb7f80e3bc0c79"
+    },
+    {
+      "path": "fs1.jsdos.part002",
+      "size": 47185920,
+      "sha256": "38cc3ad035096c5464a76508d431cd4ea9bf45d03346fe00d65ee2b3c7c5ab01"
+    },
+    {
+      "path": "fs1.jsdos.part003",
+      "size": 47185920,
+      "sha256": "0f5638cb0129f2b13558a4ec2c9bff693fa4d197477999af7c5d0c78b00dc45d"
+    },
+    {
+      "path": "fs1.jsdos.part004",
+      "size": 47185920,
+      "sha256": "d9fd37bc949ce8df824e60e63573d03f14c06b599f2183eb963aaf5618f6a563"
+    },
+    {
+      "path": "fs1.jsdos.part005",
+      "size": 47185920,
+      "sha256": "d163cd845976e78169a24abf0df928f120626dacff870961ddfddb4326f7d6bd"
+    },
+    {
+      "path": "fs1.jsdos.part006",
+      "size": 47185920,
+      "sha256": "5ffbe7762ecccd309b4fa9fcbefc6abb916325973634f03a3e925e96a3442c53"
+    },
+    {
+      "path": "fs1.jsdos.part007",
+      "size": 42084611,
+      "sha256": "e522b7e27b7879a07688800279ce6b2b34be01ea88dd31dfa4edd9ce9b824a36"
+    }
+  ]
+}
