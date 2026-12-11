@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "fileName": "dragon.jsdos",
+  "mimeType": "application/octet-stream",
+  "totalSize": 50760686,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "dragon.jsdos.part001",
+      "size": 47185920,
+      "sha256": "0f7efd5970676b992f4a648c57b36f52e545be61cc17275db72f737b421f9f11"
+    },
+    {
+      "path": "dragon.jsdos.part002",
+      "size": 3574766,
+      "sha256": "9448db0d7d179dc23e3ff0c94a0d9fd2fdaf458cf199cc4fd3ee1e5e44ace1e6"
+    }
+  ]
+}

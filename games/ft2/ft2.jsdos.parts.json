@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "fileName": "ft2.jsdos",
+  "mimeType": "application/octet-stream",
+  "totalSize": 97287552,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "ft2.jsdos.part001",
+      "size": 47185920,
+      "sha256": "b15e7407ea17cbc69a6937b58e60ea79b2cb4915b6303a3b1eee1b0249444d81"
+    },
+    {
+      "path": "ft2.jsdos.part002",
+      "size": 47185920,
+      "sha256": "b10440cf6b016fe822ca201fc1a41fcaa27034c940b4486b2e436965a0f2f2cb"
+    },
+    {
+      "path": "ft2.jsdos.part003",
+      "size": 2915712,
+      "sha256": "4eb77d384fb95fb43c10e547ea01c244b132bb71995c6be2f4f5a97a4b679b9a"
+    }
+  ]
+}

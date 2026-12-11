@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "fileName": "simtown.jsdos",
+  "mimeType": "application/octet-stream",
+  "totalSize": 50881612,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "simtown.jsdos.part001",
+      "size": 47185920,
+      "sha256": "56f51323b9779c488831a968c39d1ccd6dd0f0d2a96338eace98d36897f0ed25"
+    },
+    {
+      "path": "simtown.jsdos.part002",
+      "size": 3695692,
+      "sha256": "a50fbb433a575d1442a5d22a9120bee71fe63f4edcab2b32cbc2fca017bf9c31"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "fileName": "fs5.jsdos",
+  "mimeType": "application/octet-stream",
+  "totalSize": 62173453,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "fs5.jsdos.part001",
+      "size": 47185920,
+      "sha256": "8cb79ed12bcd05dc2680287e60f98c69b5decc41b23324ba25a8353d8b56e014"
+    },
+    {
+      "path": "fs5.jsdos.part002",
+      "size": 14987533,
+      "sha256": "835554736ecefaa23d2c94a0d268df86e511fdda70b60af6292a339f2f945033"
+    }
+  ]
+}

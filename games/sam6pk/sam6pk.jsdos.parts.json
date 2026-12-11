@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "fileName": "sam6pk.jsdos",
+  "mimeType": "application/octet-stream",
+  "totalSize": 97862439,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "sam6pk.jsdos.part001",
+      "size": 47185920,
+      "sha256": "6e5ad15da0ac5b2539c9a172fcdce6da1c5eb51d05f40a3e43f5e0ecd295ede5"
+    },
+    {
+      "path": "sam6pk.jsdos.part002",
+      "size": 47185920,
+      "sha256": "b2d6ede89725c4c0479bd1df12016b959697f45004e0b81f9986edff1850b067"
+    },
+    {
+      "path": "sam6pk.jsdos.part003",
+      "size": 3490599,
+      "sha256": "af88b91c9421184ac0e334a86dbe6710ff7c2d58e94be9f992ea3de06bcc6976"
+    }
+  ]
+}

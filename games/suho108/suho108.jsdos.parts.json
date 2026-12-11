@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "fileName": "suho108.jsdos",
+  "mimeType": "application/octet-stream",
+  "totalSize": 63420744,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "suho108.jsdos.part001",
+      "size": 47185920,
+      "sha256": "4da301716b68c2eb0d92e9487339058c959689304973f09fbc928c753fc51a0b"
+    },
+    {
+      "path": "suho108.jsdos.part002",
+      "size": 16234824,
+      "sha256": "f05c27c0c7bdc5143ffa16ccc606241a6d30a100f7a0d0f06154e0d174bdf8e9"
+    }
+  ]
+}
