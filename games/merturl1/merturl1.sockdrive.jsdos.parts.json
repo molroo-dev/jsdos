@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "fileName": "merturl1.sockdrive.jsdos",
+  "mimeType": "application/zip",
+  "totalSize": 140026495,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "merturl1.sockdrive.jsdos.part001",
+      "size": 47185920,
+      "sha256": "95649eab1bc02c5b107386171b6671b5b2e337c6b68d0e4bdc652dec38af3af9"
+    },
+    {
+      "path": "merturl1.sockdrive.jsdos.part002",
+      "size": 47185920,
+      "sha256": "187d956e65cb598cfcabf4cad112e211fe4b4d00f6d5327ef9f115f1593903d1"
+    },
+    {
+      "path": "merturl1.sockdrive.jsdos.part003",
+      "size": 45654655,
+      "sha256": "274dcf84048ee14a5ed77c8001620fe57bd57008f6bbf4ee45ba2ddf78b31835"
+    }
+  ]
+}

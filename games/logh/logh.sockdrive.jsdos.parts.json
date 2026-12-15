@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "fileName": "logh.sockdrive.jsdos",
+  "mimeType": "application/zip",
+  "totalSize": 215153546,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "logh.sockdrive.jsdos.part001",
+      "size": 47185920,
+      "sha256": "9f13660b7c986f4b87f8f4ad70c120098e6e0608ad674660aae460f9bacb8ea7"
+    },
+    {
+      "path": "logh.sockdrive.jsdos.part002",
+      "size": 47185920,
+      "sha256": "a0db75803a8dffd794c3efc889873d8fc36641cc254b7858fc312664d5789c9e"
+    },
+    {
+      "path": "logh.sockdrive.jsdos.part003",
+      "size": 47185920,
+      "sha256": "d9aa4bae11b6ef15112730b2c71e62c0e4db6a690255f0c19a8563524b56cffc"
+    },
+    {
+      "path": "logh.sockdrive.jsdos.part004",
+      "size": 47185920,
+      "sha256": "fce24c9cacd347da084632814c2e508f228d91fa29c4811aa7275ad2bb97ce14"
+    },
+    {
+      "path": "logh.sockdrive.jsdos.part005",
+      "size": 26409866,
+      "sha256": "bcb68da42e5398f338a4e97b74deb1d1100eccdc84df3859d4e814f9f6b46452"
+    }
+  ]
+}
