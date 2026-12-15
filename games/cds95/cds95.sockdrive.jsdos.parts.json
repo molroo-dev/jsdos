@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "fileName": "cds95.sockdrive.jsdos",
+  "mimeType": "application/zip",
+  "totalSize": 248629362,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "cds95.sockdrive.jsdos.part001",
+      "size": 47185920,
+      "sha256": "bff0d7e48e2b8e2757e052322941e419db4b7b6ec9e5531200711944c3b1c8f0"
+    },
+    {
+      "path": "cds95.sockdrive.jsdos.part002",
+      "size": 47185920,
+      "sha256": "ad6ab0e2a9f05f8e67363a6aaf8b84a114a3e7c2404ab34f7b5ae21ac62e35de"
+    },
+    {
+      "path": "cds95.sockdrive.jsdos.part003",
+      "size": 47185920,
+      "sha256": "7c3eafea1a78bac690b8663e938a2405992e507a5918ee6394e0b478a346eb84"
+    },
+    {
+      "path": "cds95.sockdrive.jsdos.part004",
+      "size": 47185920,
+      "sha256": "b730078a3edb209b42bf2d1dfbb217596be30706dec1d6de202f71d5455d9bd9"
+    },
+    {
+      "path": "cds95.sockdrive.jsdos.part005",
+      "size": 47185920,
+      "sha256": "7a19e5220ee9613e2d260ef6a2df7448781470fb79efd5f05ea683d28fb3473c"
+    },
+    {
+      "path": "cds95.sockdrive.jsdos.part006",
+      "size": 12699762,
+      "sha256": "91819d2092971a77ea3770bd40f5bd7b2aee11d5ad581395e61d392c14b89aaa"
+    }
+  ]
+}
