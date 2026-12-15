@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "fileName": "flying-sb.sockdrive.jsdos",
+  "mimeType": "application/zip",
+  "totalSize": 160509540,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "flying-sb.sockdrive.jsdos.part001",
+      "size": 47185920,
+      "sha256": "e24fc534e8fbbc3d32c114b6d796c6f1dcf8bc327b2eefef0b685a41a892b9af"
+    },
+    {
+      "path": "flying-sb.sockdrive.jsdos.part002",
+      "size": 47185920,
+      "sha256": "5abb6926b7589d66281bfeacb93b6db4c792463547dfc6c0e9cf30756ee26c4a"
+    },
+    {
+      "path": "flying-sb.sockdrive.jsdos.part003",
+      "size": 47185920,
+      "sha256": "1c1cb62de51a0ce17969f3909c509932c8ec90df997b7a35a01bd6df08ca77ee"
+    },
+    {
+      "path": "flying-sb.sockdrive.jsdos.part004",
+      "size": 18951780,
+      "sha256": "958f712ee87a53f1e994268d99bd19f5b320e6e14f433e03d1dfc822152be77d"
+    }
+  ]
+}

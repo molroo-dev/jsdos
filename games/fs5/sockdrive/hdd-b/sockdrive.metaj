@@ -1,0 +1,1 @@
+{"name":"fs5-hdd-b","size":15120,"sector_size":512,"cylinders":30,"heads":16,"sectors":63,"ahead_read":262144,"range_count":60,"dropped_ranges":[37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59],"preload_ranges":[0],"small_ranges":[]}
