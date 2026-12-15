@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "fileName": "ys2eternal.sockdrive.jsdos",
+  "mimeType": "application/zip",
+  "totalSize": 154263589,
+  "chunkSize": 47185920,
+  "parts": [
+    {
+      "path": "ys2eternal.sockdrive.jsdos.part001",
+      "size": 47185920,
+      "sha256": "9f1d086a3f743138fef078cde556b8a429903c3c8688e108d18baf2c1255a70e"
+    },
+    {
+      "path": "ys2eternal.sockdrive.jsdos.part002",
+      "size": 47185920,
+      "sha256": "efd19f5b0f0fbbfe314b69eed648ba6586bc5711d7a8a5c8713e3f6799a21192"
+    },
+    {
+      "path": "ys2eternal.sockdrive.jsdos.part003",
+      "size": 47185920,
+      "sha256": "a85a6e822932899bba02bfe850a4a2e9400317b72fe2fcd533bf9db4ac0ed1be"
+    },
+    {
+      "path": "ys2eternal.sockdrive.jsdos.part004",
+      "size": 12705829,
+      "sha256": "ac1e7138ee8e1eb84883106984152f4713b7a50253c2913d524cfd63d6b6806a"
+    }
+  ]
+}
